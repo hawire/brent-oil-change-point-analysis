@@ -1,0 +1,15 @@
+date,event_type,event_description,sector
+2008-09-15,Financial Crisis,Global financial crisis and collapse of Lehman Brothers,Macro
+2010-12-17,OPEC Decision,OPEC agrees to maintain production levels amid weak demand,Policy
+2011-03-15,Arab Spring,Political unrest in Libya and the broader Middle East,Geopolitical
+2014-11-27,OPEC Decision,OPEC decides not to cut production despite oversupply,Policy
+2015-01-16,Sanctions,Joint Comprehensive Plan of Action sanctions relief discussions intensify,Policy
+2018-05-08,Sanctions,US sanctions on Iran tighten global supply concerns,Policy
+2018-11-30,OPEC Decision,OPEC and allies agree to production cuts,Policy
+2020-03-11,Pandemic,WHO declares COVID-19 pandemic,Macro
+2020-04-20,OPEC Decision,Saudi Arabia and Russia price war escalates,Policy
+2021-10-07,Conflict,Escalation of conflict in the Middle East raises supply concerns,Geopolitical
+2022-02-24,Conflict,Russia invades Ukraine and disrupts energy markets,Geopolitical
+2022-04-02,OPEC Decision,OPEC+ announces production cuts to support prices,Policy
+2022-06-13,Sanctions,EU and G7 impose additional sanctions on Russia,Policy
+2022-09-30,Macro Shock,Energy market volatility continues amid recession concerns,Macro
