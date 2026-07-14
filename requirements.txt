@@ -5,6 +5,7 @@ seaborn>=0.13.0
 statsmodels>=0.14.0
 pytest>=7.0.0
 flask>=3.0.0
+yfinance>=0.2.0
 pymc>=5.0.0
 arviz>=0.17.0
 scipy>=1.10.0
