@@ -24,9 +24,10 @@ pip install -r requirements.txt
 For later Bayesian modeling work, optional PyMC and ArviZ dependencies are listed in the requirements file.
 
 ## Final submission notes
-The repository now includes a complete analysis workflow package for the final submission:
-- A reproducible Python analysis pipeline that generates figures, a report, and a simple dashboard.
-- A curated event dataset of major oil-market shocks.
-- Validation through pytest to confirm the repository structure and analysis outputs.
+The repository now includes a fuller submission aligned with the assignment brief:
+- A reproducible Python analysis pipeline that generates figures and reports.
+- A Bayesian change-point model implemented with PyMC, including posterior summaries and MCMC diagnostics.
+- A lightweight Flask dashboard exposing the Bayesian results through a simple web interface.
+- Validation through pytest to confirm the repository structure, modeling workflow, and outputs.
 
-Generated outputs are stored in the `outputs/` directory and can be reviewed directly.
+Generated outputs are stored in the `outputs/` directory and the dashboard can be launched with `python app.py`.
