@@ -1,0 +1,4 @@
+1. Open by framing the structural break question and the role of exogenous shocks.
+2. Explain the real-data pipeline and how the event catalogue is overlaid with price behavior.
+3. Emphasize the posterior change point and its alignment with crisis periods.
+4. Close with limitations and the next steps for the modeling and dashboard work.

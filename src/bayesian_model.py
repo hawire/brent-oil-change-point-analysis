@@ -14,6 +14,7 @@ except Exception:  # pragma: no cover
     az = None
 
 from src.event_loader import load_major_events
+from src.brent_data import load_brent_prices
 
 
 def build_synthetic_series(events: pd.DataFrame, length: int = 240) -> pd.Series:
@@ -105,8 +106,8 @@ def run_bayesian_analysis(output_dir: str | Path | None = None) -> Dict[str, obj
     output_dir = Path(output_dir or root / "outputs")
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    events = load_major_events(root / "data" / "major_events.csv")
-    series = build_synthetic_series(events)
+    prices = load_brent_prices(root / "data" / "brent_prices.csv")
+    series = pd.Series(prices["log_price"].to_numpy(), index=prices["date"], name="brent_log_price")
     result = fit_bayesian_change_point(series)
 
     summary_df = pd.DataFrame(result["summary"])
