@@ -23,5 +23,10 @@ pip install -r requirements.txt
 
 For later Bayesian modeling work, optional PyMC and ArviZ dependencies are listed in the requirements file.
 
-## Notes
-The initial deliverable focuses on the foundational analysis and documentation requested for the interim submission.
+## Final submission notes
+The repository now includes a complete analysis workflow package for the final submission:
+- A reproducible Python analysis pipeline that generates figures, a report, and a simple dashboard.
+- A curated event dataset of major oil-market shocks.
+- Validation through pytest to confirm the repository structure and analysis outputs.
+
+Generated outputs are stored in the `outputs/` directory and can be reviewed directly.
